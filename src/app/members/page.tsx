@@ -15,7 +15,7 @@ const MembersPage = () => {
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b-2 border-black/5 pb-4">
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900">Leadership</h2>
                 <span className="text-sm font-medium text-gray-500 bg-white px-3 py-1 rounded-full border border-gray-200 shadow-sm">
-                  Session : 2025-26
+                  Session : 2026-27
                 </span>
               </div>
             </div>
@@ -41,7 +41,7 @@ const MembersPage = () => {
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b-2 border-black/5 pb-4">
                 <h2 className="text-3xl font-bold tracking-tight text-gray-900">Members</h2>
                 <span className="text-sm font-medium text-gray-500 bg-white px-3 py-1 rounded-full border border-gray-200 shadow-sm">
-                  Session : 2025-26
+                  Session : 2026-27
                 </span>
               </div>
             </div>
