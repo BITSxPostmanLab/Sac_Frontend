@@ -1,18 +1,20 @@
-FROM node:23-alpine
+FROM node:22-alpine
 
-RUN npm install -g pnpm 
+RUN npm install -g pnpm@9.15.9
 
 WORKDIR /app
 
-COPY package* pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml ./
 
-RUN pnpm install
+# frozen: build exactly the patched versions in the lockfile, never older ones
+RUN pnpm install --frozen-lockfile
 
 COPY . .
 
-RUN pnpm build
+RUN pnpm build && chown -R node:node /app/.next
+
+USER node
 
 EXPOSE 3000
 
-CMD [ "pnpm","start" ]  
-
+CMD ["node", "node_modules/next/dist/bin/next", "start", "-p", "3000"]

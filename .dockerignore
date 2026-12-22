@@ -21,3 +21,11 @@ package-lock.json
 *.tsbuildinfo
 next-env.d.ts
 
+
+# Added 20 Dec 2026 after the Dec 2025 compromise
+.git
+svchost
+weax.txt
+*.bak
+*.failed-*
+RECOVERY INFORMATION.txt
