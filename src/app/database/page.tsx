@@ -6,6 +6,7 @@ import { ALargeSmall, Divide, RotateCcw } from 'lucide-react';
 import { AlignLeft } from 'lucide-react';
 import { Calendar } from 'lucide-react';
 import { CircleChevronDown } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import DomainFilterComponent from '@/components/database/DomainFilterComponent';
 import YesNoFilter from '@/components/database/YesNoFilter';
 import { useQuery } from '@tanstack/react-query';
@@ -192,6 +193,11 @@ const CompetitionDatabasePage = () => {
       className: 'col-span-2',
       icon: <AlignLeft className={iconClass} />,
     },
+    {
+      text: 'Website / Apply',
+      className: '',
+      icon: <ExternalLink className={iconClass} />,
+    },
   ];
 
   const resetFilters = () => {
@@ -208,7 +214,7 @@ const CompetitionDatabasePage = () => {
 
       >
         {/* Header Row */}
-        <div className="grid grid-cols-10 min-w-[1400px]">
+        <div className="grid grid-cols-11 min-w-[1400px]">
           {labels.map((label, ind) => (
             <div
               key={ind}
@@ -224,8 +230,8 @@ const CompetitionDatabasePage = () => {
         </div>
 
         {/* Reset Button Row */}
-        <div className="grid grid-cols-10 min-w-[1400px] mb-4">
-          <div className="col-span-10 p-2 border border-slate-300 bg-gray-50">
+        <div className="grid grid-cols-11 min-w-[1400px] mb-4">
+          <div className="col-span-11 p-2 border border-slate-300 bg-gray-50">
             <Button
               onClick={resetFilters}
               variant="outline"

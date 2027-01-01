@@ -64,17 +64,23 @@ export type Resources = {
 
 
 export type ProgramData = {
-  id: number;
+  id: number | string;
   name: string;
   organization: string;
   start_date: string | null;
   end_date: string | null;
-  prospective: boolean;
+  prospective: boolean | null; // null means unknown
   domains: string;
-  is_recurring: boolean;
+  is_recurring: boolean | null; // null means unknown
   skillsets: string;
   created_at: string;
   updated_at: string;
+  // Only on entries that come from OppSync
+  deadline?: string | null;
+  apply_url?: string;
+  source_credit?: string;
+  source_url?: string;
+  note?: string;
 };
 
 
